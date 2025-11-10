@@ -5,7 +5,7 @@
 
 ## Oun içi görüntü:
 
----![HyperCasualMotorcycleGame](https://github.com/user-attachments/assets/f2706378-45b2-454f-90c3-de832cd14569)
+![HyperCasualMotorcycleGame](https://github.com/user-attachments/assets/f2706378-45b2-454f-90c3-de832cd14569)
 
 ## Temel Özellikler
 
